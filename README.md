@@ -1,5 +1,7 @@
+
 # ASFIA AIMAN
-### Senior Backend Engineer · Laravel & PHP · SaaS Architecture · AI Engineering
+
+### 💻 Senior Backend Engineer · Laravel & PHP · SaaS Architecture · AI Engineering
 
 **I don't just build applications. I engineer the systems that make them work.**
 
@@ -9,50 +11,55 @@ My focus is building software that is not only functional, but maintainable, eff
 
 **5+ Years in Software Engineering** · **Production SaaS Systems** · **Backend Architecture**
 
-**Pakistan | Open to International Remote Opportunities & Relocation**
+🌍 **Pakistan | Open to International Remote Opportunities & Relocation**
 
-[Email](mailto:aiman.asfia@gmail.com) · [LinkedIn](https://www.linkedin.com/in/asfia-aiman/) · [GitHub](https://github.com/asfiaaiman)
+[![Email](https://img.shields.io/badge/Email-355C7D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aiman.asfia@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2867B2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asfia-aiman/)
+[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asfiaaiman)
 
 ---
 
-## THE ENGINEERING RECORD
+## 🏆 THE ENGINEERING RECORD
 
 <p align="center">
   <a href="https://ghcommits.com/u/asfiaaiman">
     <img src="https://ghcommits.com/api/badge/asfiaaiman.svg" alt="GitHub Commit Rank" />
   </a>
+  <a href="https://committers.top/pakistan_private">
+    <img src="https://user-badge.committers.top/pakistan_private/asfiaaiman.svg" alt="Pakistan Private GitHub Committer Ranking" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=asfiaaiman&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api?username=asfiaaiman&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Statistics" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asfiaaiman&layout=compact&theme=transparent&hide_border=true" alt="Most Used Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asfiaaiman&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Most Used Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=asfiaaiman&theme=github-compact&hide_border=true" alt="GitHub Contribution Activity" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=asfiaaiman&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity" />
 </p>
 
 ---
 
-## WHAT I ENGINEER
+## 🧠 WHAT I ENGINEER
 
 I work across the backend engineering lifecycle, from architectural decisions to production optimization.
 
 | Domain | Engineering Focus |
 |---|---|
-| Backend Engineering | Laravel, PHP, OOP, SOLID, reusable services |
-| System Architecture | Service-oriented architecture, domain-driven design |
-| Database Engineering | MySQL, query optimization, data integrity |
-| API Ecosystems | REST APIs, third-party integrations, payment gateways |
-| SaaS Development | Business platforms, dashboards, multi-tenant systems |
-| Application Performance | Query reduction, caching, refactoring, optimization |
+| 🟦 Backend Engineering | Laravel, PHP, OOP, SOLID, reusable services |
+| 🟪 System Architecture | Service-oriented architecture, domain-driven design |
+| 🟩 Database Engineering | MySQL, query optimization, data integrity |
+| 🟧 API Ecosystems | REST APIs, third-party integrations, payment gateways |
+| 🟨 SaaS Development | Business platforms, dashboards, multi-tenant systems |
+| 🟥 Application Performance | Query reduction, caching, refactoring, optimization |
 
 ---
 
-## THE TECHNOLOGY STACK
+## ⚙️ THE TECHNOLOGY STACK
 
 **Backend & Architecture**
 
@@ -67,7 +74,6 @@ I work across the backend engineering lifecycle, from architectural decisions to
 ![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logoColor=white)
 ![Blade](https://img.shields.io/badge/Blade-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
 
 **Data & Infrastructure**
@@ -82,13 +88,17 @@ I work across the backend engineering lifecycle, from architectural decisions to
 ![Tabby](https://img.shields.io/badge/Tabby-292929?style=for-the-badge)
 ![Moyassar](https://img.shields.io/badge/Moyassar-1677FF?style=for-the-badge)
 
+**AI & Programming Languages**
+
+![Python](https://img.shields.io/badge/Python-Basic%20%7C%20Learning%20Advanced-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
 ---
 
-## ENGINEERING THAT MAKES A DIFFERENCE
+## 🚀 ENGINEERING THAT MAKES A DIFFERENCE
 
 I measure engineering by what changes after the code is shipped.
 
-**66 → 35 Database Queries**
+### 📉 66 → 35 Database Queries
 
 Reduced dashboard database queries from 66 to 35, eliminating duplicate queries while preserving the existing JSON response.
 
@@ -105,54 +115,58 @@ I care about the details that are easy to overlook but expensive to ignore in pr
 
 ---
 
-## SELECTED ENGINEERING WORK
+## 💼 SELECTED ENGINEERING WORK
 
 Projects and platforms I've contributed to:
 
-### Syntopia Dashboard
+### 🟦 Syntopia Dashboard
+
 Multi-tenant SaaS dashboard featuring payment integrations and scalable backend architecture.
 
 **Stack:** Laravel 12 · Service-Oriented Architecture
 
-### Invoice Tracker
+[🌐 Visit Platform](http://syntopia.ai/)
+
+### 🟪 Invoice Tracker
+
 An invoicing and reporting platform with VAT validation and a modern reactive interface.
 
 **Stack:** Laravel 12 · Vue 3 · Inertia.js
 
-[Explore on GitHub](https://github.com/asfiaaiman/invoice-tracker)
+[🔗 Explore on GitHub](https://github.com/asfiaaiman/invoice-tracker)
 
-### Mulhim.sa
+### 🟩 Mulhim.sa
+
 Continuing medical education platform with domain-driven architecture and integrated payment systems.
 
 **Stack:** Laravel · DDD · SOA · Tabby · Moyassar
 
-[Visit Platform](https://www.mulhim.sa/)
+[🌐 Visit Platform](https://www.mulhim.sa/)
 
-### Nooks Dubai
+### 🟧 Nooks Dubai
+
 Booking and scheduling platform with payment processing and real-time notification integrations.
 
 **Stack:** Laravel 11 · REST APIs · Firebase
 
-[Visit Platform](https://nooksdubai.com/)
+[🌐 Visit Platform](https://nooksdubai.com/)
 
 ---
 
-## HOW I APPROACH ENGINEERING
+## 🎯 HOW I APPROACH ENGINEERING
 
 Good software isn't defined by how much code is written. It's defined by how well the system works.
 
-My engineering principles:
-
-- **Architecture before complexity:** Design systems that remain understandable as they grow.
-- **SOLID over shortcuts:** Build reusable components with clear responsibilities.
-- **Performance is a feature:** Optimize database queries and eliminate unnecessary work.
-- **Data integrity is non-negotiable:** Protect business rules and transactional consistency.
-- **Maintainability matters:** Write code that another developer can understand, extend, and trust.
-- **Production over perfection:** Deliver reliable solutions without losing sight of engineering quality.
+- **🏗️ Architecture before complexity:** Design systems that remain understandable as they grow.
+- **♻️ SOLID over shortcuts:** Build reusable components with clear responsibilities.
+- **⚡ Performance is a feature:** Optimize database queries and eliminate unnecessary work.
+- **🔐 Data integrity is non-negotiable:** Protect business rules and transactional consistency.
+- **🧩 Maintainability matters:** Write code that another developer can understand, extend, and trust.
+- **🚢 Production over perfection:** Deliver reliable solutions without losing sight of engineering quality.
 
 ---
 
-## BEYOND TRADITIONAL BACKEND ENGINEERING
+## 🤖 BEYOND TRADITIONAL BACKEND ENGINEERING
 
 ### Exploring the intersection of AI, data, and software engineering.
 
@@ -160,19 +174,19 @@ The software industry is changing. I don't intend to stand still.
 
 I'm expanding my engineering capabilities into artificial intelligence, machine learning, and data-driven systems, building on my existing backend development experience.
 
-Current learning and exploration:
+**Current learning and exploration:**
 
-- Python and Machine Learning
-- Generative AI and Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- AI-powered applications and backend integrations
-- Data Analytics and intelligent software systems
+- 🐍 Python and Machine Learning
+- 🧠 Generative AI and Large Language Models (LLMs)
+- 🔎 Retrieval-Augmented Generation (RAG)
+- ⚙️ AI-powered applications and backend integrations
+- 📊 Data Analytics and intelligent software systems
 
 My long-term direction is to combine strong software engineering foundations with practical AI capabilities.
 
 ---
 
-## CONTINUOUS LEARNING & PROFESSIONAL DEVELOPMENT
+## 📚 CONTINUOUS LEARNING & PROFESSIONAL DEVELOPMENT
 
 - **Introduction to Generative AI** – Credly
 - **Elements of AI** – University of Helsinki
@@ -182,26 +196,27 @@ My long-term direction is to combine strong software engineering foundations wit
 
 ---
 
-## LET'S BUILD SOMETHING THAT MATTERS.
+## 🌐 LET'S BUILD SOMETHING THAT MATTERS.
 
 I'm interested in working with ambitious engineering teams building meaningful products, sophisticated SaaS platforms, and technology that solves real-world problems.
 
 **Currently open to:**
 
-- International Remote Opportunities
-- Backend Engineering Roles
-- SaaS & Platform Engineering
-- International Teams
-- Relocation Opportunities
+- 🌍 International Remote Opportunities
+- 💻 Backend Engineering Roles
+- 🏗️ SaaS & Platform Engineering
+- 🤝 International Teams
+- ✈️ Relocation Opportunities
 
 **Have an interesting engineering challenge?**
 
-[Let's connect](mailto:aiman.asfia@gmail.com?subject=Engineering%20Opportunity) · [LinkedIn](https://www.linkedin.com/in/asfia-aiman/)
+[![Let's Connect](https://img.shields.io/badge/Let's_Connect-355C7D?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:aiman.asfia@gmail.com?subject=Engineering%20Opportunity)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-2867B2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asfia-aiman/)
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=asfiaaiman&label=Profile%20Views&color=355746&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=asfiaaiman&label=PROFILE%20VIEWS&color=355C7D&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <p align="center">
